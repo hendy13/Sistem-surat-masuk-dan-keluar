@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
-};
+  reactStrictMode: true,
+  images: {
+    domains: ['rdmmkvzgjvltjccfbbwq.supabase.co'], // Supabase Storage domain
+  },
+}
 
-export default nextConfig;
+export default nextConfig
